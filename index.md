@@ -39,14 +39,8 @@ Some insights may be generated using Apple Intelligence features when supported 
 ## Data sharing
 We do not sell your data. We do not share your personal data with third parties for marketing.
 
-## Analytics
-[Choose ONE of these sections:]
-
-### Option A — No analytics
+### No analytics
 AfterShift does not use third-party analytics SDKs.
-
-### Option B — Privacy-friendly analytics (if you use any)
-We may collect basic, privacy-friendly usage metrics (e.g., feature usage counts) to improve the app. This data is not used for advertising.
 
 ## Data deletion
 You can delete your data at any time inside the app:
@@ -56,4 +50,4 @@ If you delete the app, local data is removed from your device. If iCloud sync is
 
 ## Contact
 If you have questions, contact:
-**Email:** [support@email.com]
+gymlogger.app@proton.me
